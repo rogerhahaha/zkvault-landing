@@ -4,6 +4,7 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import { toast } from "sonner";
 import Image from "next/image";
+import Link from "next/link";
 import {
   ShieldCheck,
   Wallet,
@@ -78,9 +79,12 @@ function Navigation() {
             >
               GitHub
             </a>
-            <button className="px-5 py-2 rounded-full bg-white text-black font-semibold text-sm glow-ring-hover transition-all">
+            <Link
+              href="/app"
+              className="px-5 py-2 rounded-full bg-white text-black font-semibold text-sm glow-ring-hover transition-all"
+            >
               Launch App <ArrowRight className="inline w-4 h-4 ml-1" />
-            </button>
+            </Link>
           </div>
         </div>
       </div>
@@ -157,9 +161,12 @@ function HeroSection() {
           transition={{ delay: 0.6 }}
           className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-10"
         >
-          <button className="w-full sm:w-auto px-8 py-3 rounded-full bg-white text-black font-semibold text-base glow-ring-hover transition-all">
+          <Link
+            href="/app"
+            className="w-full sm:w-auto px-8 py-3 rounded-full bg-white text-black font-semibold text-base glow-ring-hover transition-all text-center"
+          >
             Launch App <ArrowRight className="inline w-4 h-4 ml-1" />
-          </button>
+          </Link>
           <a
             href={config.githubRepo}
             target="_blank"
