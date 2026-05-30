@@ -7,46 +7,20 @@ import './globals.css'
 const inter = Inter({ 
   subsets: ['latin'],
   variable: '--font-inter',
-  display: 'swap',
 })
 
 const jetbrainsMono = JetBrains_Mono({ 
   subsets: ['latin'],
-  variable: '--font-jetbrains-mono',
-  display: 'swap',
+  variable: '--font-mono',
 })
 
 export const metadata: Metadata = {
-  title: 'ZK-Vault Personal — Privacy-First USD Stablecoin Vault on Aleo',
-  description: 'Your USD stablecoin safe with a built-in credit card. Daily small spends single-sig. Large transfers multisig. Recovery via guardians. Privacy by Aleo\'s ZK rollup.',
+  title: 'ZK-Vault | Privacy-First Vaults on Aleo',
+  description: 'Privacy-first financial tools for the Aleo economy. Personal, Team, Aggregator, and Yield vaults with zero-knowledge proof protection.',
   generator: 'v0.app',
-  keywords: ['Aleo', 'ZK', 'zero knowledge', 'stablecoin', 'vault', 'crypto', 'privacy', 'USDC', 'multisig'],
-  openGraph: {
-    title: 'ZK-Vault Personal — Privacy-First USD Stablecoin Vault',
-    description: 'Your USD stablecoin safe with a built-in credit card. Privacy by Aleo\'s ZK rollup.',
-    type: 'website',
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'ZK-Vault Personal — Privacy-First USD Stablecoin Vault',
-    description: 'Your USD stablecoin safe with a built-in credit card. Privacy by Aleo\'s ZK rollup.',
-  },
   icons: {
-    icon: [
-      {
-        url: '/icon-light-32x32.png',
-        media: '(prefers-color-scheme: light)',
-      },
-      {
-        url: '/icon-dark-32x32.png',
-        media: '(prefers-color-scheme: dark)',
-      },
-      {
-        url: '/icon.svg',
-        type: 'image/svg+xml',
-      },
-    ],
-    apple: '/apple-icon.png',
+    icon: '/logo.png',
+    apple: '/logo.png',
   },
 }
 
@@ -63,16 +37,16 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${inter.variable} ${jetbrainsMono.variable} bg-[#0A0A0F]`}>
-      <body className="font-sans antialiased bg-[#0A0A0F] text-white">
+      <body className="font-sans antialiased bg-[#0A0A0F]">
         {children}
         <Toaster 
           theme="dark" 
-          position="bottom-center"
+          position="bottom-right"
           toastOptions={{
             style: {
               background: '#13131A',
               border: '1px solid rgba(255, 255, 255, 0.1)',
-              color: '#fff',
+              color: '#ffffff',
             },
           }}
         />
