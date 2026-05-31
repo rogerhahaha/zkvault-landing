@@ -264,10 +264,10 @@ function Navigation() {
               GitHub
             </a>
             <Link
-              href="/"
+              href="/personal"
               className="px-5 py-2 rounded-full bg-white text-black font-semibold text-sm glow-ring-hover transition-all"
             >
-              Marketing <ArrowRight className="inline w-4 h-4 ml-1" />
+              Personal <ArrowRight className="inline w-4 h-4 ml-1" />
             </Link>
           </div>
         </div>
