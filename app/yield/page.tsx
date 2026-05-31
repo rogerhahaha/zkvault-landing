@@ -3,7 +3,7 @@
 import { useState } from "react"
 import Image from "next/image"
 import Link from "next/link"
-import { motion } from "framer-motion"
+import { motion, AnimatePresence } from "framer-motion"
 import {
   Menu,
   X,
@@ -157,6 +157,7 @@ export default function YieldPage() {
         </div>
 
         {/* Mobile Menu */}
+        <AnimatePresence>
         {mobileMenuOpen && (
           <motion.div
             initial={{ opacity: 0, x: "100%" }}
@@ -193,6 +194,7 @@ export default function YieldPage() {
             </div>
           </motion.div>
         )}
+        </AnimatePresence>
       </nav>
 
       {/* HERO */}

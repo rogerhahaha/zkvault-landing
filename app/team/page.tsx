@@ -3,7 +3,7 @@
 import { useState } from "react"
 import Image from "next/image"
 import Link from "next/link"
-import { motion } from "framer-motion"
+import { motion, AnimatePresence } from "framer-motion"
 import {
   Menu,
   X,
@@ -126,6 +126,7 @@ export default function TeamVaultPage() {
         </div>
 
         {/* Mobile Menu */}
+        <AnimatePresence>
         {mobileMenuOpen && (
           <motion.div
             initial={{ opacity: 0, x: "100%" }}
@@ -162,6 +163,7 @@ export default function TeamVaultPage() {
             </div>
           </motion.div>
         )}
+        </AnimatePresence>
       </nav>
 
       {/* HERO */}
@@ -366,16 +368,16 @@ export default function TeamVaultPage() {
               </div>
               <div className="flex items-center gap-2 flex-wrap">
                 <code className="bg-background px-3 py-2 rounded-lg text-sm text-white font-mono">
-                  {truncateAddress("at1u849wanjsklf2da", 8, 8)}
+                  {truncateAddress("at1u849wanj868a097fewamxjshpr9gvh4ky3f3pep07rjkl80xesqsklf2da", 8, 8)}
                 </code>
                 <button
-                  onClick={() => copyToClipboard("at1u849wanjsklf2da")}
+                  onClick={() => copyToClipboard("at1u849wanj868a097fewamxjshpr9gvh4ky3f3pep07rjkl80xesqsklf2da")}
                   className="p-2 text-muted-foreground hover:text-primary transition-colors"
                 >
                   <Copy size={14} />
                 </button>
                 <a
-                  href="https://explorer.provable.com/program/vault_personal.aleo"
+                  href="https://explorer.provable.com/transaction/at1u849wanj868a097fewamxjshpr9gvh4ky3f3pep07rjkl80xesqsklf2da"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-1 text-sm text-secondary hover:text-primary transition-colors"
